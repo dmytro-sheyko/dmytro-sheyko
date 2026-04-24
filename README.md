@@ -1,4 +1,6 @@
-## Hi there 👋
+[![JavaScript Junior Certificate](https://img.shields.io/badge/JavaScript_Certified-Junior-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white&labelColor=4A3800)](https://certificates.dev/javascript/certificates/a0944fad-56a1-4b2c-9f10-9af53823596e)
+[![JavaScript Mid-Level Certificate](https://img.shields.io/badge/JavaScript_Certified-Mid--Level-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white&labelColor=4A3800)](https://certificates.dev/javascript/certificates/a098b8a5-f0cb-46dc-b3b4-f62a8e2141f1)
+[![React Junior Certificate](https://img.shields.io/badge/React_Certified-Junior-61DAFB?style=for-the-badge&logo=react&logoColor=white&labelColor=1A365D)](https://certificates.dev/react/certificates/a19e318d-5d83-44f9-96c1-078864d3067d)
 
 <!--
 **dmytro-sheyko/dmytro-sheyko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
