@@ -1,10 +1,11 @@
 | | Junior | Middle | Senior | Artisan |
 |-|-------:|-------:|-------:|--------:|
 | **JavaScript** | [![JavaScript Junior Certificate](https://img.shields.io/badge/JavaScript_Certified-Junior-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white&labelColor=4A3800)](https://certificates.dev/javascript/certificates/a0944fad-56a1-4b2c-9f10-9af53823596e) | [![JavaScript Mid-Level Certificate](https://img.shields.io/badge/JavaScript_Certified-Mid--Level-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white&labelColor=4A3800)](https://certificates.dev/javascript/certificates/a098b8a5-f0cb-46dc-b3b4-f62a8e2141f1) | _in progress_ | - |
+| **TypeScript** | [![TypeScript Junior Certificate](https://img.shields.io/badge/TypeScript_Certified-Junior-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=1A365D)](https://certificates.dev/typescript/certificates/a38d2065-6db3-49b9-8a92-93116291978b) |  _in progress_ |  _in progress_ | - |
 | **React** | [![React Junior Certificate](https://img.shields.io/badge/React_Certified-Junior-61DAFB?style=for-the-badge&logo=react&logoColor=white&labelColor=1A365D)](https://certificates.dev/react/certificates/a19e318d-5d83-44f9-96c1-078864d3067d) | [![React Mid-Level Certificate](https://img.shields.io/badge/React_Certified-Mid--Level-61DAFB?style=for-the-badge&logo=react&logoColor=ite&labelColor=1A365D)](https://certificates.dev/react/certificates/a297a672-1495-4c45-a8e3-ea421873a90e) |  _in progress_ | - |
-| **Angular** |  _in progress_ |  _in progress_ |  _in progress_ | - |
 | **Vue.js** | - |  _in progress_ |  _in progress_ | - |
 | **Nuxt** | - |  _in progress_ |  _in progress_ | - |
+| **Angular** |  _in progress_ |  _in progress_ |  _in progress_ | - |
 | **Laravel** | _in progress_ |  _in progress_ |  _in progress_ |  _in progress_ |
 
 
